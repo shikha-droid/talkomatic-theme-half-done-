@@ -1,0 +1,128 @@
+﻿/* Talkomatic Colours */
+:root {
+  --primary: #ff009d;
+  --background-color: #0a0a0f:
+  –text-color: #e0e0ff;
+  --left-panel-background-color: #111122;
+  --external-links-background-color: #1a1a2e;
+  --hover-external-links-background-color: #0f0f1a;
+  --visited-external-links-background-color: #1b1b1b;
+  --known-as-section-background-color: #fdf5e6;
+  --logform-background-color: white;
+  --logform-button-background-color: black;
+  --hover-logform-button-background-color: #cccccc;
+  --create-room-section-background-color: #fdf5e6;
+  --learn-more-section-background-color: #616161;
+  --room-name-input-background-color: white;
+  --go-chat-button-background-color: #ff009d;
+  --hover-go-chat-button-background-color: #00f0ff;
+  --right-panel-background-color: #0d0d14;
+  --room-background-color: #000000;
+  --room-enter-button-background-color: #00f0ff;
+  --toggle-menu-button-background-color: #9e9e9e;
+  --hide-menu-button-background-color: #616161;
+  --hover-hide-menu-button-background-color: #cccccc;
+  --modal-background-color: rgba(0, 0, 0, 0.9);
+  --modal-content-info-background-color: #202020;
+  --close-modal-background-color: black;
+  --layout-item-background-color: black;
+  --modal-scroll-bar-track-background-color: #202020;
+  --modal-scroll-bar-thumb-background-color: #616161;
+  --custom-modal-background-color: rgba(0, 0, 0, 0.85);
+  --modal-content-background-color: #141428;
+  --close-modal-button-background-color: rgba(0, 0, 0, 0.3);
+  --hover-close-modal-button-background-color: rgba(0, 0, 0, 0.6);
+  --modal-title-background-gradient-top-color: #616161;
+  --modal-title-background-gradient-bottom-color: #303030;
+  --modal-input-background-color: black;
+  --modal-button-background-color: #1a1a2e;
+  --hover-modal-button-background-color: #00f0ff;
+  --modal-confirm-button-background-color: black;
+  --hover-modal-confirm-button-background-color: black;
+  --spectate-button-background-color: black;
+  --spectator-indicator-background-color: #ff2e2e;
+  --spectator-count-background-color: rgba(255, 235, 59, 0.1);
+  --spectator-notice-background-color: rgba(255, 0, 157, 0.9);
+  --spectator-disabled-chat-input-background-color: #222222;
+  --spectator-room-type-background-color: #ffeb3b;
+  --disabled-emotes-button-background-color: #333333;
+  --left-panel-color: white;
+  --lobby-label-color: white;
+  --external-links-color: white;
+  --known-as-section-color: black;
+  --logform-button-color: white;
+  --create-room-section-color: black;
+  --learn-more-section-color: white;
+  --hover-learn-more-section-color: #ff2e2e;
+  --lobby-form-color: white;
+  --lobby-form-radio-label-color: white;
+  --go-chat-button-color: #ffffff;
+  --right-panel-color: #202020;
+  --room-name-color: #ff009d;
+  --room-details-color: #00f0ff;
+  --user-detail-color: white;
+  --user-detail-number-color: white;
+  --room-enter-button-color: #000000;
+  --hover-room-enter-button-color: #ff009d;
+  --room-bottom-section-color: #cccccc;
+  --copyright-info-color: white;
+  --toggle-menu-button-color: white;
+  --hide-menu-button-color: white;
+  --hover-hide-menu-button-color: black;
+  --modal-content-info-color: white;
+  --hover-close-modal-color: black;
+  --layout-item-color: white;
+  --creator-color: white;
+  --creator-link-color: white;
+  --visited-creator-link-color: white;
+  --hover-creator-link-color: #c7c7c7;
+  --modal-content-color: #e0e0ff;
+  --hover-close-modal-button-color: #ff009d;
+  --modal-message-color: #f0f0f0;
+  --input-error-color: #ff5252;
+  --modal-button-color: #ffffff;
+  --modal-confirm-button-color: white;
+  --spectate-button-color: white;
+  --hover-spectate-button-color: black;
+  --full-room-name-color: #949494;
+  --spectator-indicator-color: #333333;
+  --spectator-count-color: #ffeb3b;
+  --spectator-notice-color: #ffffff;
+  --spectator-room-type-color: #333333;
+
+
+  --logform-border-color: white;
+  --room-name-input-border-color: white;
+  --room-top-border-color: #ff009d;
+  --modal-content-info-border-color: #616161;
+  --close-modal-border-color: #616161;
+  --layout-item-border-color: #616161;
+  --close-modal-button-border-color: #444444;
+  --modal-input-border-color: #00f0ff;
+  --focus-modal-input-border-color: #ff2e2e;
+  --modal-button-border-color: #444444;
+  --hover-modal-button-border-color: #666666;
+  --spectator-count-border-color: rgba(255, 235, 59, 0.3);
+
+
+  --modal-content-info-shadow-color: rgba(0, 0, 0, 0.5);
+  --modal-content-shadow-color: rgba(255, 0, 157, 0.5);
+  --focus-modal-input-shadow-color: rgba(0, 255, 255, 0.3);
+  --hover-spectate-button-shadow-color: rgba(255, 235, 59, 0.3);
+  --spectator-notice-shadow-color: rgba(0, 0, 0, 0.3);
+  --enter-button-shadow-color: rgba(0, 0, 0, 0.2);
+
+
+  --focus-creator-link-outline-color: #c7c7c7;
+  
+  --discord-icon-color: #7289da;
+  --community-icon-color: #ff009d;
+  --info-circle-icon-color: #00f0ff;
+  --youtube-play-circle-icon-color: #ff2e2e;
+  --app-directory-icon-color: #6f42c1;
+  --documentation-icon-color: #9d00ff;
+  --donate-icon-color: #ee3fcb;
+  --themes-icon-gradient-left-color: red;
+  --themes-icon-gradient-middle-color: green;
+  --themes-icon-gradient-right-color: blue;
+}
